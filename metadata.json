@@ -1,0 +1,8 @@
+{
+  "name": "GMB Growth AI",
+  "description": "Multi-tenant SaaS for Google Business Profile growth, local SEO workflows, one-profile quota governance, and approval-first AI automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
